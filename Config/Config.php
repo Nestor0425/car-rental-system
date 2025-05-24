@@ -1,9 +1,9 @@
 <?php
-const base_url = "http://localhost/cars/";
+const base_url = "http://localhost/Sistema-de-alquiler-de-vehiculos-php8-y-mysql-mvc/";
 const host = "localhost";
 const user = "root";
 const pass = "";
-const db = "alquiler";
+const db = "rentacar";
 const charset = "charset=utf8";
 //CONFIGURACION SMTP
 const HOST_SMTP = 'smtp.gmail.com';
